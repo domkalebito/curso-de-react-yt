@@ -5,6 +5,16 @@ function AddTask({onAddTaskSubmit, onNotify}) {
   const [title, setTitle] = useState()
   const [desc, setDesc] = useState()
 
+  function onSubmit() {
+    if (!title.trim || !desc.trim) {
+      onNotify()
+    }else{
+      onAddTaskSubmit(title, desc)
+      setTitle("")
+      setDesc("")
+    }
+  }
+
   return (
     <div className="flex flex-col space-y-4 p-6 bg-slate-300 rounded-md shadow-lg w-full">
       <Input
@@ -21,12 +31,7 @@ function AddTask({onAddTaskSubmit, onNotify}) {
       />
       <button type="submit"
         className="text-white font-medium bg-slate-500 py-2 rounded-md hover:bg-slate-400 hover:text-slate-500 transition-all"
-        onClick={() => {
-          if (!title || !desc) return onNotify()
-          onAddTaskSubmit(title, desc)
-          setTitle("")
-          setDesc("")
-        }}
+        onClick={onSubmit}
       >
         Adicionar
       </button>

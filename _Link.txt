@@ -12,7 +12,20 @@ Curso de React para Completos Iniciantes [2024]
 	npm install uuid
 	npm i react-router-dom
 
-	git init
+
+Comandos usados no Git e GitHub  ->  https://sujeitoprogramador.com/github-aula7/
+
+  Comandos Git:
+    Criando um repositório    git init
+    Verificando alterações    git status
+    Salvando arquivos         git add .
+    Comitando arquivos        git commit -m "inicial"
+
+  GitHub
+    Define o nome principal   git remote add origin https://github.com/domkalebito/curso-de-react-yt.git
+    Linkar com a nuvem        git branch -M main
+    Envia o projeto           git push -u origin main
+
 
 
 	00:26:36 O que é State (Estado)?

@@ -92,33 +92,35 @@ function App() {
 
 
   return (
-    <div className='w-screen h-full bg-slate-500 flex flex-col items-center pt-4'>
-      <div className='w-11/12 sm:w-[600px] flex flex-col justify-center items-center space-y-4'>
-        <h1 className='text-3xl text-slate-100 font-bold text-center'>
-          Gereciador de Tarefas
-        </h1>
-        <AddTask
-          tasks={tasks}
-          onAddTaskSubmit={onAddTaskSubmit}
-          onNotify={onNotify}
-        /> 
-        <Tasks
-          tasks={tasks}
-          onTaskClick={onTaskClick}
-          onDeleteTaskClick={onDeleteTaskClick}
-        />
-        <ToastContainer
-          position="top-center"
-          autoClose={2000}
-          hideProgressBar={false}
-          newestOnTop={false}
-          closeOnClick={false}
-          rtl={false}
-          pauseOnFocusLoss={false}
-          draggable={false}
-          pauseOnHover={false}
-          theme="dark"
-        />
+    <div className='w-full h-screen bg-slate-500'>
+      <div className='w-screen h-full bg-slate-500 flex flex-col items-center pt-4'>
+        <div className='w-11/12 sm:w-[600px] flex flex-col justify-center items-center space-y-4'>
+          <h1 className='text-3xl text-slate-100 font-bold text-center'>
+            Gereciador de Tarefas
+          </h1>
+          <AddTask
+            tasks={tasks}
+            onAddTaskSubmit={onAddTaskSubmit}
+            onNotify={onNotify}
+          /> 
+          <Tasks
+            tasks={tasks}
+            onTaskClick={onTaskClick}
+            onDeleteTaskClick={onDeleteTaskClick}
+          />
+          <ToastContainer
+            position="top-center"
+            autoClose={2000}
+            hideProgressBar={false}
+            newestOnTop={false}
+            closeOnClick={false}
+            rtl={false}
+            pauseOnFocusLoss={false}
+            draggable={false}
+            pauseOnHover={false}
+            theme="dark"
+          />
+        </div>
       </div>
     </div>
   )
