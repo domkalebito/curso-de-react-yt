@@ -1,0 +1,43 @@
+Curso de React para Completos Iniciantes [2024]
+	https://www.youtube.com/watch?v=2RWsLmu8yVc&t=6498s
+	https://v3.tailwindcss.com/docs/flex-direction
+	https://lucide.dev/icons/
+	https://jsonplaceholder.typicode.com/
+
+	npm create vite@latest
+	npm install
+	npm install -D tailwindcss@3 postcss autoprefixer
+	npx tailwindcss init -p
+	npm install lucide-react
+	npm install uuid
+	npm i react-router-dom
+
+	git init
+
+
+	00:26:36 O que é State (Estado)?
+	00:35:46 Conhecendo o Tailwind CSS
+	00:42:12 Props
+	00:46:08 Renderizando listas
+	00:49:29 Botão de "Ver detalhes"
+	00:52:49 Alterando uma tarefa para concluída
+	00:56:30 Funções como Props
+	00:58:14 Renderização condicional
+	01:01:21 Apagando tarefas
+	01:05:23 Adicionando tarefas (componente AddTasks)
+	01:17:00 Adicionando validações na criação de uma tarefa
+	01:20:08 Página de detalhes da tarefa com React Router
+	01:25:40 Acessando parâmetros da URL
+	01:28:26 Navegação entre páginas
+	01:31:28 Estilizando a tela de detalhes da tarefa
+	01:38:32 Salvando tarefas no LocalStorage
+	01:45:08 APIs & JSONPlaceholder
+	01:53:55 Criando o componente Input
+	01:58:17 Criando o componente Button
+	02:01:03 Criando o componente Title
+	02:03:12 Revisão dos componentes
+	02:04:18 Componentes de Classe
+	02:07:29 Deploy da aplicação
+	02:14:43 Entendendo renderização condicional
+	02:15:28 Próximos passos
+	02:24:50 Conclusão
